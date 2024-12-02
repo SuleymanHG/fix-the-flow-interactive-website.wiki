@@ -2,7 +2,7 @@
 
 Voordat je een Wireflow gaat tekenen, moet je eerst goed beschrijven wie de gebruiker is en wat de doelen van de gebruiker zijn. Daarna kun je met een *User Story* de interactie beschrijven die je gaat ontwerpen.
 
-Een *User Story* is een korte beschrijving (story) van wat een gebruiker (user) wil. Het is een kort verhaaltje, geschreven vanuit de gebruiker, en het maakt duidelijk wat een gebruiker wil. Bijvoobeeld: `Als een online shopper, wil ik de mogelijkheid hebben om producten te vergelijken, zodat ik de beste keuze kan maken en geld kan besparen.`
+Een *User Story* is een korte beschrijving (story) van wat een gebruiker (user) wil. Het is een kort verhaaltje, geschreven vanuit de gebruiker, en het maakt duidelijk wat een gebruiker wil. Bijvoorbeeld: `Als een online shopper, wil ik de mogelijkheid hebben om producten te vergelijken, zodat ik de beste keuze kan maken en geld kan besparen.`
 
 Een *User Story* volg een vaste schrijfwijze: 
 
@@ -14,3 +14,5 @@ Een *User Story* volg een vaste schrijfwijze:
 
 
 ##User story
+Als gebruiker wil ik kunnen filteren tussen de verschillende foto's in de site.
+
