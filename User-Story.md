@@ -1,4 +1,4 @@
-## User Story
+## User Story Opdracht Beschrijving
 
 Voordat je een Wireflow gaat tekenen, moet je eerst goed beschrijven wie de gebruiker is en wat de doelen van de gebruiker zijn. Daarna kun je met een *User Story* de interactie beschrijven die je gaat ontwerpen.
 
