@@ -13,6 +13,6 @@ Een *User Story* volg een vaste schrijfwijze:
 3. Maak een issue aan met de *User Story*. Hier ga je het ontwerp en uitwerking van de interactie in bijhouden.
 
 
-##User story
+# User story
 Als gebruiker wil ik kunnen filteren tussen de verschillende foto's in de site.
 
